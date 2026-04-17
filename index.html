@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev Detective</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1> Dev Detective</h1>
+    <div class="search-box">
+        <input type="text" id="username" placeholder="Enter GitHub username">
+        <button onclick="searchUser()">Search</button>
+    </div>
+    <div id="loading"></div>
+    <div id="result"></div>
+    <hr>
+    <h2> Battle Mode</h2>
+    <div class="battle-box">
+        <input type="text" id="user1" placeholder="First Username">
+        <input type="text" id="user2" placeholder="Second Username">
+        <button onclick="battleUsers()">Battle</button>
+    </div>
+    <div id="battleResult"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
